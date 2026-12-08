@@ -1,0 +1,316 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #20243a;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 235px;
+  background: #171b35;
+  color: white;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  padding: 30px 20px;
+}
+
+.brand {
+  font-size: 27px;
+  font-weight: bold;
+  margin-bottom: 55px;
+}
+
+.brand span {
+  color: #8c83ff;
+}
+
+.side-label,
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  color: #8589a5;
+}
+
+.nav-item {
+  padding: 15px 12px;
+  margin: 9px 0;
+  border-radius: 9px;
+  color: #c5c7d8;
+}
+
+.nav-item.active {
+  background: #34395f;
+  color: white;
+}
+
+.sidebar-bottom {
+  position: absolute;
+  bottom: 25px;
+  color: #999db7;
+  font-size: 12px;
+}
+
+.main {
+  margin-left: 235px;
+  padding: 30px 40px;
+  max-width: 1500px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 27px;
+  margin: 7px 0;
+}
+
+.profile-icon {
+  background: #e5e2ff;
+  color: #5144c7;
+  padding: 14px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.welcome {
+  background: linear-gradient(110deg, #5147c9, #8174ef);
+  color: white;
+  padding: 30px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.welcome h2 {
+  font-size: 25px;
+  margin: 12px 0;
+}
+
+.welcome p {
+  color: #e5e2ff;
+}
+
+.eyebrow.light {
+  color: #dedaff;
+}
+
+.welcome-symbol {
+  font-size: 65px;
+  padding: 15px;
+}
+
+.panel {
+  background: white;
+  border-radius: 14px;
+  padding: 27px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 18px rgba(25, 30, 65, 0.04);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.section-heading h2,
+.results h2 {
+  margin: 8px 0;
+}
+
+.step-tag {
+  background: #efedff;
+  color: #5b50c9;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+input:not([type="range"]),
+select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dedfea;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #c6c0ff;
+  border-color: #7468e9;
+}
+
+.muted {
+  color: #85899b;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 30px;
+  margin: 25px 0;
+}
+
+.skill-row {
+  display: grid;
+  grid-template-columns: 120px 1fr 35px;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-row input {
+  width: 100%;
+  accent-color: #6659df;
+}
+
+.skill-row strong {
+  color: #5c50ce;
+  text-align: right;
+}
+
+.analyze-button {
+  background: #5b50d6;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 15px 22px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.analyze-button:hover {
+  background: #4439b9;
+}
+
+.score-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background: #f1efff;
+  padding: 22px;
+  border-radius: 12px;
+  margin: 22px 0;
+}
+
+.score-number {
+  font-size: 38px;
+  font-weight: bold;
+  color: #5b50d6;
+}
+
+.score-card h3 {
+  margin: 0 0 7px;
+}
+
+.score-card p {
+  margin: 0;
+  font-size: 13px;
+  color: #656a7d;
+}
+
+.gap-title {
+  margin-top: 25px;
+}
+
+.gap-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eeeef4;
+  padding: 14px 0;
+}
+
+.gap-row p {
+  color: #85899b;
+  font-size: 12px;
+  margin: 6px 0 0;
+}
+
+.gap-badge {
+  background: #fff1e9;
+  color: #c56b37;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.roadmap li {
+  margin: 12px 0;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  color: #9295a5;
+  font-size: 12px;
+  padding: 20px;
+}
+
+@media (max-width: 800px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 18px;
+  }
+
+  .skills-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+
+  .skill-row {
+    grid-template-columns: 105px 1fr 35px;
+  }
+
+  .welcome-symbol {
+    display: none;
+  }
+}
